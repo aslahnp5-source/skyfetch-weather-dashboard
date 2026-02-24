@@ -46,4 +46,6 @@ function displayWeather(data) {
 }
 
 // Call the function when page loads
-getWeather('London');
+getWeather('Paris');     // Try Paris
+getWeather('New York');  // Try New York
+getWeather('Tokyo');     // Try Tokyo
